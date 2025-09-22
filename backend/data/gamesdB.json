@@ -1,0 +1,70 @@
+[
+  {
+    "id": 2,
+    "location": {
+      "longitude": 26.75581980496645,
+      "latitude": 38.328608503900746
+    },
+    "time": "2025-09-21T17:23:00.000Z",
+    "sport": "soccer",
+    "creatorId": 4,
+    "creatorUsername": "efeenderer",
+    "participants": [
+      {
+        "id": 4,
+        "username": "efeenderer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "location": {
+      "longitude": 26.787036024034023,
+      "latitude": 38.37169352320883
+    },
+    "time": "2025-09-21T09:08:00.000Z",
+    "sport": "tennis",
+    "creatorId": 10,
+    "creatorUsername": "ideasem",
+    "participants": [
+      {
+        "id": 10,
+        "username": "ideasem"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "location": {
+      "longitude": 26.762173287570477,
+      "latitude": 38.32612219942794
+    },
+    "time": "2025-09-21T14:17:00.000Z",
+    "sport": "tennis",
+    "creatorId": 4,
+    "creatorUsername": "efeenderer",
+    "participants": [
+      {
+        "id": 4,
+        "username": "efeenderer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "location": {
+      "longitude": 26.766455434262753,
+      "latitude": 38.32788574059085
+    },
+    "time": "2025-09-24T09:00:00.000Z",
+    "sport": "basketball",
+    "creatorId": 11,
+    "creatorUsername": "enderefe",
+    "participants": [
+      {
+        "id": 11,
+        "username": "enderefe"
+      }
+    ]
+  }
+]

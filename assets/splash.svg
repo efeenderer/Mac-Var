@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="2048" height="2048" viewBox="0 0 2048 2048" xmlns="http://www.w3.org/2000/svg">
+  <rect width="2048" height="2048" fill="#007AFF"/>
+  <circle cx="1024" cy="1024" r="800" fill="white" opacity="0.9"/>
+  <circle cx="1024" cy="1024" r="600" fill="#007AFF"/>
+  <path d="M1024 624 L1124 924 L1444 924 L1184 1104 L1284 1404 L1024 1224 L764 1404 L864 1104 L604 924 L924 924 Z" fill="white"/>
+  <text x="1024" y="1700" font-family="Arial" font-size="200" fill="white" text-anchor="middle">Sports App</text>
+</svg> 
